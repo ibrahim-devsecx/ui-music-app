@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="tv_size_large">38sp</dimen>
+    <dimen name="radius_btn">20dp</dimen>
+    <dimen name="size_btn">120dp</dimen>
+    <dimen name="pading_btn">16dp</dimen>
+    <dimen name="size_tv_normail">16dp</dimen>
+    <dimen name="margin_tv">24dp</dimen>
+</resources>
